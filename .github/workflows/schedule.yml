@@ -2,7 +2,7 @@ name: attendance
 
 on:
   schedule:
-    - cron: '15 2 * * *'
+    - cron: '15 16 * * *'
   workflow_dispatch:
   workflow_call:
     secrets:
